@@ -67,8 +67,9 @@ Write-Host "ATTENTION : Une fenetre va s'ouvrir pour vous connecter a GitHub." -
 Write-Host ""
 
 # Add, Commit, Push
+git add model_comparison_results.csv
 git add .
-git commit -m "Mise en ligne automatique du projet DL"
+git commit -m "Ajout des resultats de comparaison et mise a jour"
 git branch -M main
 git push -u origin main
 
